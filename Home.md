@@ -22,3 +22,11 @@ This directory has all the mini practice assignments of Python Basic programming
 1. Write a Python Program to Check Leap Year?
 1. Write a Python Program to Check Prime Number?
 1. Write a Python Program to Print all Prime Numbers in an Interval of 1-10000?
+
+### Programming_Assingment4 :
+1. Write a Python Program to Find the Factorial of a Number?
+1.  Write a Python Program to Display the multiplication Table?
+1.  Write a Python Program to Print the Fibonacci sequence?
+1.  Write a Python Program to Check Armstrong Number?
+1.  Write a Python Program to Find Armstrong Number in an Interval?
+1.  Write a Python Program to Find the Sum of Natural Numbers?
